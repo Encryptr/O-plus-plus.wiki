@@ -7,6 +7,7 @@ Operators:
 - // Minus
 * // Multiply
 / // Divide
+% // Mod
 = // Equal
 ```
 
