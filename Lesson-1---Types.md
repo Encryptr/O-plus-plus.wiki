@@ -8,20 +8,20 @@ String
 Boolean
 Array (in the working)
 
-Here is an example
+Here is an example (**Comments in O++ start with #***)
 ```js
-// Integer 
+# Integer 
 32 -2
 
-// Real
+# Real
 23.2 -3.9
 
-// String
+# String
 "hello world"
 
-// Boolean
+# Boolean
 true false
 
-// Array
+# Array
 [1,2,3]
 ```
