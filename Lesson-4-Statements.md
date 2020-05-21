@@ -7,7 +7,7 @@ if 10+2 == 10+3-1 {
    // code
 }
 
-if 2.2 > 3.3
+if (2.2 > 3.3) // Block is not required for if statements
    // do something
 ```
 
