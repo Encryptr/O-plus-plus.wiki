@@ -12,3 +12,7 @@ func minus(a,b) {
    return a-b;
 }
 ```
+This allows for a function call to be treated as a value.
+```
+var result = minus(10,5); # result is now 5
+``` 
