@@ -3,10 +3,10 @@
 
 ```js
 var hello = "Hello world";
-
 var int = 123;
 var real = 2.3;
 var is = true;
+var array = [1,2,3];
 ```
 
 Variables in O++ can be redeclared under one condition. The condition is that the type **cannot** be changed! 
