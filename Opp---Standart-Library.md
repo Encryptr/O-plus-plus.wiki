@@ -8,6 +8,9 @@ func echo(...)
 func input() 
 func rand() 
 func typeof(a)
+func str_to_num(a)
+func getc(a)
+func len(a)
 ```
 
 ***
@@ -53,4 +56,14 @@ A function that returns type **int** and takes in 1 parameter. This function is 
 var a = 1;
 print(typeof(a)); // INT
 ```
-Output: INT (not a string but a integer)
+Output: INT (not a string but an integer)
+
+***
+
+str_to_num
+A function that returns an **int** and takes in one parameter of type string. This function is used for converting a string containing a number to a number.
+```ks
+var a = "10";
+print(str_to_num(a)); // INT: 10
+```
+Output: INT
